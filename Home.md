@@ -10,8 +10,20 @@ These issues are not specific to any games.
 
 #### Music ####
 - **[High] PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
+- IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
+
+#### Tilesets ####
+- Need to be able to right-click on a tile to export or replace it, so you don't have to do that to the whole tileset.
+- Need to be able to insert and delete tiles.
+- **[Easy] Cosmo Actors tileset has background transparency, but the tileset viewer doesn't show them as transparent.**
 
 ## Game-specific ##
+#### Cosmo's Cosmic Adventures ####
+- **[Easy] Studio prompts about actor tilesets possibly being in the wrong format, but they all load fine.**
+- Some actor images are wrong (start of E1L1).
+- Player start point shows up as question mark - should be handled as generic start point.
+- **[Easy] Actors all appear one tile too low.**
+
 #### Duke Nukem I ####
 - Tiles aren't yet mapped completely.
 - **[Easy] Studio prompts to open each tileset as the format isn't identified correctly.**
@@ -22,3 +34,6 @@ These issues are not specific to any games.
 - Images for map actors are not drawn, and show up as question marks.
 - Teleporters (e.g. E1L1) cannot be edited.
 - [Low] Map backdrop is fixed and shrunk to fit, rather than being parallaxed (if that option is set in the map file.)
+
+#### Word Rescue ####
+- Actors all appear too low - looks like the coordinates are of the bottom of the images rather than the top.
