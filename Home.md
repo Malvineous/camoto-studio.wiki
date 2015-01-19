@@ -35,5 +35,9 @@ These issues are not specific to any games.
 - Teleporters (e.g. E1L1) cannot be edited.
 - [Low] Map backdrop is fixed and shrunk to fit, rather than being parallaxed (if that option is set in the map file.)
 
+#### Major Stryker ####
+- No level editor.
+- Files from epsiodes 2 and 3 need to be added to the XML, along with all levels from episode 1.
+
 #### Word Rescue ####
 - Actors all appear too low - looks like the coordinates are of the bottom of the images rather than the top.
