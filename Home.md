@@ -12,6 +12,12 @@ These issues are not specific to any games.
 - **[High] PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
 
 ## Game-specific ##
+#### Duke Nukem I ####
+- Tiles aren't yet mapped completely.
+- **[Easy] Studio prompts to open each tileset as the format isn't identified correctly.**
+- Backdrops won't open, because the header bytes indicate there are zero tiles.  Create a new type `duke1-drop` based off `ccaves-sub` to override this.  Or create a special image type similar to `CosmoBackdropImageType` so the resulting single image can be used as a map backdrop in the level editor.
+- Sound effects cannot be opened (Studio) or edited (libgamemusic).
+
 #### Duke Nukem II ####
 - Images for map actors are not drawn, and show up as question marks.
 - Teleporters (e.g. E1L1) cannot be edited.
