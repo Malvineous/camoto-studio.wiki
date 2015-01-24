@@ -11,6 +11,7 @@ These issues are not specific to any games.
 #### Music ####
 - **[High] PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
+- Map MIDI channel aftertouch to/from note volume commands
 
 #### Tilesets ####
 - Need to be able to right-click on a tile to export or replace it, so you don't have to do that to the whole tileset.
