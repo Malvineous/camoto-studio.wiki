@@ -11,8 +11,17 @@ These issues are not specific to any games.
 #### Music ####
 - **[High] PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
-- Map MIDI channel aftertouch to/from note volume commands
+- MIDI: Map MIDI channel aftertouch to/from note volume commands.
 - Add test to confirm saving a song with identical patches (only differing in .rhythm flag) get merged into the one entry.
+- TBSA: files play perc notes at the same time, but they happen to be read in correctly so they sound fine when playing.  But when writing them out e.g. to an IMF file, the order gets swapped so the wrong frequencies are used, and the IMF version doesn't sound correct.
+
+    Create a new type of 'priority event' (if this will work for the mod nature of TBSA) and store the priority of each event on the two shared OPL channels, so that after the song is loaded, a function can run through the events in a song and convert the prioritised notes to normal notes, while at the same time copying the frequency from all the highest priority notes to the lower ones.
+
+    Then once this is done, remove the CMF-specific priority code from the MIDI handler and make it use this shared code too.
+- MIDI: Recognise MIDI control event to change patches, not just patch-change event.
+- IBK: Add test code.
+- New test: Note, delay, tempo change, another delay.  Confirm the total length is calculated correctly.
+- libgamemusic: Refactor `psMusic` to `input` in all `isInstance()` functions.
 
 #### Tilesets ####
 - Need to be able to right-click on a tile to export or replace it, so you don't have to do that to the whole tileset.
@@ -25,6 +34,9 @@ These issues are not specific to any games.
 - Some actor images are wrong (start of E1L1).
 - Player start point shows up as question mark - should be handled as generic start point.
 - **[Easy] Actors all appear one tile too low.**
+
+#### Doofus ####
+- Add write support and test code for TBSA .bsa music files.
 
 #### Duke Nukem I ####
 - Tiles aren't yet mapped completely.
@@ -41,6 +53,9 @@ These issues are not specific to any games.
 - No level editor.
 - Files from epsiodes 2 and 3 need to be added to the XML, along with all levels from episode 1.
 
+#### Raptor ####
+- mus-dmx: Handle percussion on channel 15.
+
 #### Trugg ####
 - mus-dsm-dsik: Implement pitch bends
 
@@ -48,6 +63,13 @@ These issues are not specific to any games.
 - Music: When a tom-tom note is played, the frequency must be immediately updated on the other three single-operator percussive channels.  Currently the pitch is not updated until the next notes are played, so the hi-hat and snare may sound incorrect on songs that use the tom-tom.
 - Handle default melodic and percussive instruments if we can find a song that uses them.  Maybe make decode-midi start with patch 255 instead of patch 0 so it's clear when no patch has been set.
 - Figure out the correct default percussion pitch.  [The docs](http://www.shikadi.net/moddingwiki/AdLib_MIDI_Format) say two octaves below middle-C for tom+cymbal, and seven semitones above that for hihat/snare, but that doesn't sound the name.  Vinyl's crush.mus comes out at 0.147Hz (OPL block 0 fnum 3) for the hihat/snare which is definitely not seven semitones above two octaves below middle-C...
+- Add write support for .mus files.
+
+#### Wacky Wheels ####
+- Finish reverse engineering .klm music format, fix read+write code.
 
 #### Word Rescue ####
 - Actors all appear too low - looks like the coordinates are of the bottom of the images rather than the top.
+
+#### Zone 66 ####
+- `mf2gmuz.z66` has a pattern-break event at the end.  Handle it, to avoid a long delay when looping.
