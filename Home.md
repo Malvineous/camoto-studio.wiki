@@ -12,6 +12,7 @@ These issues are not specific to any games.
 - **[High] PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
 - Map MIDI channel aftertouch to/from note volume commands
+- Add test to confirm saving a song with identical patches (only differing in .rhythm flag) get merged into the one entry.
 
 #### Tilesets ####
 - Need to be able to right-click on a tile to export or replace it, so you don't have to do that to the whole tileset.
@@ -39,6 +40,9 @@ These issues are not specific to any games.
 #### Major Stryker ####
 - No level editor.
 - Files from epsiodes 2 and 3 need to be added to the XML, along with all levels from episode 1.
+
+#### Trugg ####
+- mus-dsm-dsik: Implement pitch bends
 
 #### Vinyl Goddess From Mars ####
 - Music: When a tom-tom note is played, the frequency must be immediately updated on the other three single-operator percussive channels.  Currently the pitch is not updated until the next notes are played, so the hi-hat and snare may sound incorrect on songs that use the tom-tom.
