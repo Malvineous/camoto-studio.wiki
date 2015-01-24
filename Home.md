@@ -40,5 +40,8 @@ These issues are not specific to any games.
 - No level editor.
 - Files from epsiodes 2 and 3 need to be added to the XML, along with all levels from episode 1.
 
+#### Vinyl Goddess From Mars ####
+- Music: When a tom-tom note is played, the frequency must be immediately updated on the other three single-operator percussive channels.  Currently the pitch is not updated until the next notes are played, so the hi-hat and snare may sound incorrect on songs that use the tom-tom.
+
 #### Word Rescue ####
 - Actors all appear too low - looks like the coordinates are of the bottom of the images rather than the top.
