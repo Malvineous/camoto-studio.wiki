@@ -24,6 +24,7 @@ These issues are not specific to any games.
 - libgamemusic: Refactor `psMusic` to `input` in all `isInstance()` functions.
 - S3M: Work out how the finetune (c2spd) works for Adlib instruments (check ST3 sources?)
 - S3M: Implement pitch bends
+- Dark Ages song 5 has a wrong/loud instrument, and the Vinyl instruments (esp. tafa.mus) sound too loud as well.  Is there a problem with the note velocity calculations?
 
 #### Tilesets ####
 - Need to be able to right-click on a tile to export or replace it, so you don't have to do that to the whole tileset.
