@@ -22,6 +22,8 @@ These issues are not specific to any games.
 - IBK: Add test code.
 - New test: Note, delay, tempo change, another delay.  Confirm the total length is calculated correctly.
 - libgamemusic: Refactor `psMusic` to `input` in all `isInstance()` functions.
+- S3M: Work out how the finetune (c2spd) works for Adlib instruments (check ST3 sources?)
+- S3M: Implement pitch bends
 
 #### Tilesets ####
 - Need to be able to right-click on a tile to export or replace it, so you don't have to do that to the whole tileset.
