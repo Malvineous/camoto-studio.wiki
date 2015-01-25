@@ -41,6 +41,7 @@ These issues are not specific to any games.
 #### Dark Ages ####
 - Add files for episode 2 and 3.
 - See *Music* above for instrument/velocity issues.
+- Add write support for AdLib MDI music. (Probably don't need a write flag, just allow MIDI files to be written with OPL patches present.)
 
 #### Doofus ####
 - Add write support and test code for TBSA .bsa music files.
