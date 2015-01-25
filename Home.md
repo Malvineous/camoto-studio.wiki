@@ -11,7 +11,6 @@ These issues are not specific to any games.
 #### Music ####
 - **[High] PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
-- MIDI: Map MIDI channel aftertouch to/from note volume commands.
 - Add test to confirm saving a song with identical patches (only differing in .rhythm flag) get merged into the one entry.
 - TBSA: files play perc notes at the same time, but they happen to be read in correctly so they sound fine when playing.  But when writing them out e.g. to an IMF file, the order gets swapped so the wrong frequencies are used, and the IMF version doesn't sound correct.
 
