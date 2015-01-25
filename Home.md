@@ -38,6 +38,10 @@ These issues are not specific to any games.
 - Player start point shows up as question mark - should be handled as generic start point.
 - **[Easy] Actors all appear one tile too low.**
 
+#### Dark Ages ####
+- Add files for episode 2 and 3.
+- See *Music* above for instrument/velocity issues.
+
 #### Doofus ####
 - Add write support and test code for TBSA .bsa music files.
 
