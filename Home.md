@@ -71,6 +71,7 @@ These issues are not specific to any games.
 - Handle default melodic and percussive instruments if we can find a song that uses them.  Maybe make decode-midi start with patch 255 instead of patch 0 so it's clear when no patch has been set.
 - Figure out the correct default percussion pitch.  [The docs](http://www.shikadi.net/moddingwiki/AdLib_MIDI_Format) say two octaves below middle-C for tom+cymbal, and seven semitones above that for hihat/snare, but that doesn't sound the name.  Vinyl's crush.mus comes out at 0.147Hz (OPL block 0 fnum 3) for the hihat/snare which is definitely not seven semitones above two octaves below middle-C...
 - Add write support for .mus files.
+- Allow .tim files to be loaded independently of .mus as well as with .mus.
 
 #### Wacky Wheels ####
 - Finish reverse engineering .klm music format, fix read+write code.
