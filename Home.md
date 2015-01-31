@@ -3,13 +3,17 @@ This is the to-do list for Camoto.  If you find anything that's incomplete or do
 ## General ##
 These issues are not specific to any games.
 
+#### Studio ####
+- **[High] editor-music: PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
 - **[High] There is no standalone editor that can load files outside of a game.**
 - There is no palette editor.
 - There is no B800 (text screen) editor.
 - There is no sound editor.
+- editor-tileset: Need to be able to right-click on a tile to export or replace it, so you don't have to do that to the whole tileset.
+- editor-tileset: Need to be able to insert and delete tiles.
+- **[Easy] editor-tileset: Cosmo Actors tileset has background transparency, but the tileset viewer doesn't show them as transparent.**
 
-#### Music ####
-- **[High] PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
+#### libgamemusic ####
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
 - Add test to confirm saving a song with identical patches (only differing in .rhythm flag) get merged into the one entry.
 - TBSA: files play perc notes at the same time, but they happen to be read in correctly so they sound fine when playing.  But when writing them out e.g. to an IMF file, the order gets swapped so the wrong frequencies are used, and the IMF version doesn't sound correct.
@@ -24,11 +28,10 @@ These issues are not specific to any games.
 - S3M: Work out how the finetune (c2spd) works for Adlib instruments (check ST3 sources?)
 - S3M: Implement pitch bends
 - Dark Ages song 5 has a wrong/loud instrument, and the Vinyl instruments (esp. tafa.mus) sound too loud as well.  Is there a problem with the note velocity calculations?
-
-#### Tilesets ####
-- Need to be able to right-click on a tile to export or replace it, so you don't have to do that to the whole tileset.
-- Need to be able to insert and delete tiles.
-- **[Easy] Cosmo Actors tileset has background transparency, but the tileset viewer doesn't show them as transparent.**
+- Add XMI support
+- Add .mid type-1 support
+- Add SF2/DLS support
+- Add BNK support for 256 instrument OPL GM+perc bank for MIDI playback w/ percussion
 
 ## Game-specific ##
 #### Cosmo's Cosmic Adventures ####
