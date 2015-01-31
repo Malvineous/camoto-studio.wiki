@@ -66,6 +66,9 @@ These issues are not specific to any games.
 #### Raptor ####
 - mus-dmx: Handle percussion on channel 15.
 
+#### Stellar 7 ####
+- .raw capture is missing deep bass note at end of Dynamix logo when played through `gamemus` (note is present when same .raw file is played through AdPlug.  Note is present in the game too.)
+
 #### Trugg ####
 - mus-dsm-dsik: Implement pitch bends
 
