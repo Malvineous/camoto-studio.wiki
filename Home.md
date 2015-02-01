@@ -59,6 +59,9 @@ These issues are not specific to any games.
 - Teleporters (e.g. E1L1) cannot be edited.
 - [Low] Map backdrop is fixed and shrunk to fit, rather than being parallaxed (if that option is set in the map file.)
 
+#### Jill of the Jungle ####
+- **[Easy] Add files for episodes 2 and 3.**
+
 #### Major Stryker ####
 - No level editor.
 - Files from epsiodes 2 and 3 need to be added to the XML, along with all levels from episode 1.
