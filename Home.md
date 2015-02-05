@@ -18,6 +18,8 @@ These issues are not specific to any games.
 - Add test code for Dark Ages level files.
 - Add test code for Hocus Pocus .DAT files.
 - Refactor variable names to make them all consistent between libraries (e.g. psArchive -> input)
+- Refactor: change pEntry->fAttr = 0 to = EA_NONE
+- Refactor: unify pEntry vs fatEntry
 
 #### libgamemusic ####
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
@@ -64,6 +66,11 @@ These issues are not specific to any games.
 - Images for map actors are not drawn, and show up as question marks.
 - Teleporters (e.g. E1L1) cannot be edited.
 - [Low] Map backdrop is fixed and shrunk to fit, rather than being parallaxed (if that option is set in the map file.)
+
+#### Hocus Pocus ####
+- Level editor doesn't place point items correctly.
+- Can't edit warp points.
+- Can't edit destroyable walls.
 
 #### Jill of the Jungle ####
 - **[Easy] Add files for episodes 2 and 3.**
