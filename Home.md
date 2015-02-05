@@ -17,6 +17,7 @@ These issues are not specific to any games.
 - Rename 'fmt' to 'arch' in filenames and Doxygen headers to match other libraries.
 - Add test code for Dark Ages level files.
 - Add test code for Hocus Pocus .DAT files.
+- Refactor variable names to make them all consistent between libraries (e.g. psArchive -> input)
 
 #### libgamemusic ####
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
@@ -95,3 +96,10 @@ These issues are not specific to any games.
 
 #### Zone 66 ####
 - `mf2gmuz.z66` has a pattern-break event at the end.  Handle it, to avoid a long delay when looping.
+
+## Camoto v2 ##
+
+This is the to-do list for the next major release.
+
+- Start using C++11/14 features.
+- Remove a lot of the shared pointers where they aren't needed and replace with non-pointers, references or bare pointers.
