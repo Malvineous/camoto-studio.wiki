@@ -13,6 +13,11 @@ These issues are not specific to any games.
 - editor-tileset: Need to be able to insert and delete tiles.
 - **[Easy] editor-tileset: Cosmo Actors tileset has background transparency, but the tileset viewer doesn't show them as transparent.**
 
+#### libgamearchive ###
+- Rename 'fmt' to 'arch' in filenames and Doxygen headers to match other libraries.
+- Add test code for Dark Ages level files.
+- Add test code for Hocus Pocus .DAT files.
+
 #### libgamemusic ####
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
 - Add test to confirm saving a song with identical patches (only differing in .rhythm flag) get merged into the one entry.
