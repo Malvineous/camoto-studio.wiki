@@ -39,6 +39,7 @@ These issues are not specific to any games.
 - Add .mid type-1 support
 - Add SF2/DLS support
 - Add BNK support for 256 instrument OPL GM+perc bank for MIDI playback w/ percussion
+- Add support for 3D Realms' EMIDI spec
 
 ## Game-specific ##
 #### Cosmo's Cosmic Adventures ####
