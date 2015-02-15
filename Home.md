@@ -19,6 +19,7 @@ These issues are not specific to any games.
 - Refactor variable names to make them all consistent between libraries (e.g. psArchive -> input)
 - Refactor: change pEntry->fAttr = 0 to = EA_NONE
 - Refactor: unify pEntry vs fatEntry
+- dat-hugo: Add test code for separate-FAT variant (looks like this will bring out some bugs)
 
 #### libgamemusic ####
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
