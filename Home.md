@@ -62,7 +62,7 @@ These issues are not specific to any games.
 - Add write support for AdLib MDI music. (Probably don't need a write flag, just allow MIDI files to be written with OPL patches present.)
 
 #### Doofus ####
-- Add write support for TBSA .bsa music files.
+- Make sure game can load and play newly created TBSA .bsa music files.
 
 #### Duke Nukem I ####
 - Tiles aren't yet mapped completely.
