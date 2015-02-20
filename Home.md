@@ -86,6 +86,9 @@ These issues are not specific to any games.
 #### Raptor ####
 - mus-dmx: Handle percussion on channel 15.
 
+#### ScubaVenture ####
+- The list of required sprites in map files needs to be set, and treated differently to Monster Bash.  Until this is done, levels won't be able to be edited correctly.
+
 #### Stellar 7 ####
 - .raw capture is missing deep bass note at end of Dynamix logo when played through `gamemus` (note is present when same .raw file is played through AdPlug.  Note is present in the game too.)
 
