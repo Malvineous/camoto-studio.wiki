@@ -49,6 +49,13 @@ These issues are not specific to any games.
 - Player start point shows up as question mark - should be handled as generic start point.
 - **[Easy] Actors all appear one tile too low.**
 
+#### Crystal Caves ####
+- Remove a lot of the tiles from the foreground layer, as they cause confusion and many don't work at all
+- Add support for setting (and drawing correctly) the different background tiles and wall styles
+
+#### Dangerous Dave ####
+- Add support for getting and setting the player start position
+
 #### Dark Ages ####
 - Add files for episode 2 and 3.
 - See *Music* above for instrument/velocity issues.
