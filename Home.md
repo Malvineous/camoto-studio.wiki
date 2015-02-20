@@ -15,10 +15,7 @@ These issues are not specific to any games.
 
 #### libgamearchive ###
 - Rename 'fmt' to 'arch' in filenames and Doxygen headers to match other libraries.
-- Add test code for Dark Ages level files.
-- Refactor variable names to make them all consistent between libraries (e.g. psArchive -> input)
 - Refactor: change pEntry->fAttr = 0 to = EA_NONE
-- Refactor: unify pEntry vs fatEntry
 - dat-hugo: Add test code for separate-FAT variant (looks like this will bring out some bugs)
 
 #### libgamemusic ####
