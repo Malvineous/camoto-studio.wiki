@@ -110,6 +110,8 @@ These issues are not specific to any games.
 
 #### Zone 66 ####
 - `mf2gmuz.z66` has a pattern-break event at the end.  Handle it, to avoid a long delay when looping.
+- Handle extra attributes in tile map like destroyed tiles, which are currently lost when saving a level.
+- Provide a way for tileinfo to be edited, so that animated tiles can be customised.
 
 ## Camoto v2 ##
 
