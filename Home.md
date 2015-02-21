@@ -101,6 +101,7 @@ These issues are not specific to any games.
 - Figure out the correct default percussion pitch.  [The docs](http://www.shikadi.net/moddingwiki/AdLib_MIDI_Format) say two octaves below middle-C for tom+cymbal, and seven semitones above that for hihat/snare, but that doesn't sound the name.  Vinyl's crush.mus comes out at 0.147Hz (OPL block 0 fnum 3) for the hihat/snare which is definitely not seven semitones above two octaves below middle-C...
 - Add write support for .mus files.
 - Allow .tim files to be loaded independently of .mus as well as with .mus.
+- Mark levels as read-only in release versions of Camoto Studio until the file format has been reverse-engineered enough to allow modification.  Currently the game won't load levels that have been saved with Camoto.
 
 #### Wacky Wheels ####
 - Finish reverse engineering .klm music format, fix read+write code.
