@@ -4,7 +4,6 @@ This is the to-do list for Camoto.  If you find anything that's incomplete or do
 These issues are not specific to any games.
 
 #### Studio ####
-- **[High] editor-music: PCM instruments cannot be edited, and attempting to create a new one crashes the Studio.**
 - **[High] There is no standalone editor that can load files outside of a game.**
 - There is no palette editor.
 - There is no B800 (text screen) editor.
