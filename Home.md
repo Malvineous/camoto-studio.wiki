@@ -24,12 +24,14 @@ These issues are not specific to any games.
     Create a new type of 'priority event' (if this will work for the mod nature of TBSA) and store the priority of each event on the two shared OPL channels, so that after the song is loaded, a function can run through the events in a song and convert the prioritised notes to normal notes, while at the same time copying the frequency from all the highest priority notes to the lower ones.
 
     Then once this is done, remove the CMF-specific priority code from the MIDI handler and make it use this shared code too.
+- TBSA: Confirm whether the EffectEvent::Volume really does change the note volume immediately as is currently implemented or whether it controls the volume of the next event.
 - MIDI: Recognise MIDI control event to change patches, not just patch-change event.
 - IBK: Add test code.
 - New test: Note, delay, tempo change, another delay.  Confirm the total length is calculated correctly.
 - libgamemusic: Refactor `psMusic` to `input` in all `isInstance()` functions.
 - S3M: Work out how the finetune (c2spd) works for Adlib instruments (check ST3 sources?)
 - S3M: Implement pitch bends
+- DSM: Implement pitch bends (currently ignored)
 - Dark Ages song 5 has a wrong/loud instrument, and the Vinyl instruments (esp. tafa.mus) sound too loud as well.  Is there a problem with the note velocity calculations?
 - Add XMI support
 - Add .mid type-1 support
