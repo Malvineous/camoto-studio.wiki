@@ -72,6 +72,12 @@ These issues are not specific to any games.
 - Teleporters (e.g. E1L1) cannot be edited.
 - [Low] Map backdrop is fixed and shrunk to fit, rather than being parallaxed (if that option is set in the map file.)
 
+#### God of Thunder ####
+- Finish reverse engineering the map format (3*16 bytes after actor later + 40 bytes after object layer)
+- Figure out how the actor tiles work and implement support for them
+- Populate music attribute with song filenames
+- Populate tile list for default background tile
+
 #### Hocus Pocus ####
 - Level editor doesn't place point items correctly.
 - Can't edit warp points.
