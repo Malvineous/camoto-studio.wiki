@@ -17,6 +17,7 @@ These issues are not specific to any games.
 - dat-hugo: Add test code for separate-FAT variant (looks like this will bring out some bugs)
 
 #### libgamegraphics ####
+- tls-actrinfo is currently read-only.  Need to create test code capable of testing nested tilesets first.
 - tls-jill is currently read-only, add write support.  Will have to come up with a method of handling the VGA, EGA and CGA colour maps.  Perhaps another level of palettes?
 
 #### libgamemusic ####
