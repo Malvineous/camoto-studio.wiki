@@ -16,6 +16,9 @@ These issues are not specific to any games.
 - Rename 'fmt' to 'arch' in filenames and Doxygen headers to match other libraries.
 - dat-hugo: Add test code for separate-FAT variant (looks like this will bring out some bugs)
 
+#### libgamegraphics ####
+- tls-jill is currently read-only, add write support.  Will have to come up with a method of handling the VGA, EGA and CGA colour maps.  Perhaps another level of palettes?
+
 #### libgamemusic ####
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
 - Add test to confirm saving a song with identical patches (only differing in .rhythm flag) get merged into the one entry.
