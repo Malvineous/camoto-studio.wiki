@@ -15,6 +15,7 @@ These issues are not specific to any games.
 #### libgamearchive ###
 - Rename 'fmt' to 'arch' in filenames and Doxygen headers to match other libraries.
 - dat-hugo: Add test code for separate-FAT variant (looks like this will bring out some bugs)
+- Update test-filter.cpp so that it looks up FilterTypes like test-archive.cpp does.  Then each test file won't have to reference the code directly.
 
 #### libgamegraphics ####
 - tls-actrinfo is currently read-only.  Need to create test code capable of testing nested tilesets first.
