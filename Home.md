@@ -45,6 +45,9 @@ These issues are not specific to any games.
 - Add support for 3D Realms' EMIDI spec
 
 ## Game-specific ##
+#### Captain Comic ####
+- libgamemaps: Tileset filename for each map is read from the start of the EXE file (which is wrong.)  Figure out how to find the right offset and return the correct tileset filename.
+
 #### Cosmo's Cosmic Adventures ####
 - **[Easy] Studio prompts about actor tilesets possibly being in the wrong format, but they all load fine.**
 - Some actor images are wrong (start of E1L1).
