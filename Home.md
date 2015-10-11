@@ -86,6 +86,9 @@ These issues are not specific to any games.
 - Populate music attribute with song filenames
 - Populate tile list for default background tile
 
+#### Halloween Harry ####
+- Figure out the rest of the [sprite data block](http://www.shikadi.net/moddingwiki/GMF_Format_%28Halloween_Harry%29#Sprites)
+
 #### Hocus Pocus ####
 - Level editor doesn't place point items correctly.
 - Can't edit warp points.
