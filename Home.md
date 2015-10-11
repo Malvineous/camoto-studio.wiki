@@ -71,7 +71,8 @@ These issues are not specific to any games.
 - Make sure game can load and play newly created TBSA .bsa music files.
 
 #### Duke Nukem I ####
-- Tiles aren't yet mapped completely.
+- Finish [working out tile mapping](http://www.shikadi.net/moddingwiki/Duke_1_Level_Format#Active).
+- Allow multiple tiles to be combined into larger images so 2x2 enemies and things like the rocket appear in full.
 - **[Easy] Studio prompts to open each tileset as the format isn't identified correctly.**
 - Backdrops won't open, because the header bytes indicate there are zero tiles.  Create a new type `duke1-drop` based off `ccaves-sub` to override this.  Or create a special image type similar to `CosmoBackdropImageType` so the resulting single image can be used as a map backdrop in the level editor.
 - Sound effects cannot be opened (Studio) or edited (libgamemusic).
