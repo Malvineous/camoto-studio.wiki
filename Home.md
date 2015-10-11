@@ -50,7 +50,8 @@ These issues are not specific to any games.
 
 #### Cosmo's Cosmic Adventures ####
 - **[Easy] Studio prompts about actor tilesets possibly being in the wrong format, but they all load fine.**
-- Some actor images are wrong (start of E1L1).
+- Some actor images are wrong (E1L1).
+- Actor sprite positioning is wrong (need to work out how positioning is calculated - hanging sprites like fruit are ok, standing sprites like enemies are not)
 - Player start point shows up as question mark - should be handled as generic start point.
 - **[Easy] Actors all appear one tile too low.**
 
