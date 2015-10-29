@@ -117,11 +117,12 @@ These issues are not specific to any games.
 
 #### Vinyl Goddess From Mars ####
 - Music: When a tom-tom note is played, the frequency must be immediately updated on the other three single-operator percussive channels.  Currently the pitch is not updated until the next notes are played, so the hi-hat and snare may sound incorrect on songs that use the tom-tom.
-- Handle default melodic and percussive instruments if we can find a song that uses them.  Maybe make decode-midi start with patch 255 instead of patch 0 so it's clear when no patch has been set.
-- Figure out the correct default percussion pitch.  [The docs](http://www.shikadi.net/moddingwiki/AdLib_MIDI_Format) say two octaves below middle-C for tom+cymbal, and seven semitones above that for hihat/snare, but that doesn't sound the name.  Vinyl's crush.mus comes out at 0.147Hz (OPL block 0 fnum 3) for the hihat/snare which is definitely not seven semitones above two octaves below middle-C...
-- Add write support for .mus files.
-- Allow .tim files to be loaded independently of .mus as well as with .mus.
-- Mark levels as read-only in release versions of Camoto Studio until the file format has been reverse-engineered enough to allow modification.  Currently the game won't load levels that have been saved with Camoto.
+- Music: Handle default melodic and percussive instruments if we can find a song that uses them.  Maybe make decode-midi start with patch 255 instead of patch 0 so it's clear when no patch has been set.
+- Music: Figure out the correct default percussion pitch.  [The docs](http://www.shikadi.net/moddingwiki/AdLib_MIDI_Format) say two octaves below middle-C for tom+cymbal, and seven semitones above that for hihat/snare, but that doesn't sound the name.  Vinyl's crush.mus comes out at 0.147Hz (OPL block 0 fnum 3) for the hihat/snare which is definitely not seven semitones above two octaves below middle-C...
+- Music: Add write support for .mus files.
+- Music: Allow .tim files to be loaded independently of .mus as well as with .mus.
+- Maps: Mark levels as read-only in release versions of Camoto Studio until the file format has been reverse-engineered enough to allow modification.  Currently the game won't load levels that have been saved with Camoto.
+- Maps: Add support for all the data [following the foreground layer](http://www.shikadi.net/moddingwiki/VGFM_Level_Format).
 
 #### Wacky Wheels ####
 - Finish reverse engineering .klm music format, fix read+write code.
