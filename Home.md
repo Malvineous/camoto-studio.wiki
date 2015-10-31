@@ -15,10 +15,8 @@ These issues are not specific to any games.
 #### libgamearchive ###
 - Rename 'fmt' to 'arch' in filenames and Doxygen headers to match other libraries.
 - dat-hugo: Add test code for separate-FAT variant (looks like this will bring out some bugs)
-- Update test-filter.cpp so that it looks up FilterTypes like test-archive.cpp does.  Then each test file won't have to reference the code directly.
 
 #### libgamegraphics ####
-- tls-actrinfo is currently read-only.  Need to create test code capable of testing nested tilesets first.
 - tls-jill is currently read-only, add write support.  Will have to come up with a method of handling the VGA, EGA and CGA colour maps.  Perhaps another level of palettes?
 
 #### libgamemusic ####
@@ -51,9 +49,8 @@ These issues are not specific to any games.
 #### Cosmo's Cosmic Adventures ####
 - **[Easy] Studio prompts about actor tilesets possibly being in the wrong format, but they all load fine.**
 - Some actor images are wrong (E1L1).
-- Actor sprite positioning is wrong (need to work out how positioning is calculated - hanging sprites like fruit are ok, standing sprites like enemies are not)
 - Player start point shows up as question mark - should be handled as generic start point.
-- **[Easy] Actors all appear one tile too low.**
+- Need a lookup table of actor position offsets - some are one tile too low, some aren't, some are flipped, some are hanging, etc.
 
 #### Crystal Caves ####
 - Remove a lot of the tiles from the foreground layer, as they cause confusion and many don't work at all
@@ -134,10 +131,3 @@ These issues are not specific to any games.
 - `mf2gmuz.z66` has a pattern-break event at the end.  Handle it, to avoid a long delay when looping.
 - Handle extra attributes in tile map like destroyed tiles, which are currently lost when saving a level.
 - Provide a way for tileinfo to be edited, so that animated tiles can be customised.
-
-## Camoto v2 ##
-
-This is the to-do list for the next major release.
-
-- Start using C++11/14 features.
-- Remove a lot of the shared pointers where they aren't needed and replace with non-pointers, references or bare pointers.
