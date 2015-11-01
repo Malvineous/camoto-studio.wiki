@@ -17,7 +17,8 @@ These issues are not specific to any games.
 - dat-hugo: Add test code for separate-FAT variant (looks like this will bring out some bugs)
 
 #### libgamegraphics ####
-- tls-jill is currently read-only, add write support.  Will have to come up with a method of handling the VGA, EGA and CGA colour maps.  Perhaps another level of palettes?
+- tls-jill is currently read-only, add write support.  Will have to come up with a method of handling the VGA, EGA and CGA colour maps.  Perhaps another level of palettes? (see also Jill below)
+- `Tileset_FromImageList` doesn't handle `Item::SplitType::SingleTile` yet
 
 #### libgamemusic ####
 - IMF, MIDI and other non-tracked files need to be optimised on load so that each note is as close as possible instead of hundreds of "rows" apart.
@@ -55,9 +56,12 @@ These issues are not specific to any games.
 #### Crystal Caves ####
 - Remove a lot of the tiles from the foreground layer, as they cause confusion and many don't work at all
 - Add support for setting (and drawing correctly) the different background tiles and wall styles
+- Add tests for resizing tilesets
+- Update offsets when changing subtileset dimensions (?)
 
 #### Dangerous Dave ####
 - Add support for getting and setting the player start position
+- tls-ddave: Should realSize be smaller than storedSize? (because of the padding byte)
 
 #### Dark Ages ####
 - Add files for episode 2 and 3.
@@ -95,6 +99,9 @@ These issues are not specific to any games.
 
 #### Jill of the Jungle ####
 - **[Easy] Add files for episodes 2 and 3.**
+- Need tile writeback function as tileset cannot currently be modified
+- Work out a way of providing access to CGA and EGA tiles as well.  Perhaps multiple palettes for the tileset?
+- Tiles need to hold a reference to the main tileset (like stream_archfile)
 
 #### Major Stryker ####
 - No level editor.
