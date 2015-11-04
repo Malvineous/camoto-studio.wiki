@@ -110,6 +110,9 @@ These issues are not specific to any games.
 #### Raptor ####
 - mus-dmx: Handle percussion on channel 15.
 
+#### Secret Agent ####
+- Add a number to each level sprite on the world map to indicate which level it will go to.  These are position-based, so numbers will change on potentially all sprites as a new one is added or one is moved.  Probably no way to automatically reorder levels though.
+
 #### ScubaVenture ####
 - The list of required sprites in map files needs to be set, and treated differently to Monster Bash.  Until this is done, levels won't be able to be edited correctly.
 
