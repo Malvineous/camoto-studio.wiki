@@ -83,6 +83,12 @@ These issues are not specific to any games.
 - Teleporters (e.g. E1L1) cannot be edited.
 - [Low] Map backdrop is fixed and shrunk to fit, rather than being parallaxed (if that option is set in the map file.)
 
+#### Galactix ####
+- Add to Camoto Studio, music can be extracted
+
+#### Gateworld ####
+- Add to Camoto Studio, music can be extracted (and maybe played once XMI support is added)
+
 #### God of Thunder ####
 - Finish reverse engineering the map format (3*16 bytes after actor later + 40 bytes after object layer)
 - Figure out how the actor tiles work and implement support for them
